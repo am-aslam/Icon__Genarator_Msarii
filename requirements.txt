@@ -1,0 +1,4 @@
+Flask==3.0.3
+flask-cors==4.0.1
+gpt4all==0.3.4
+Pillow==10.3.0
